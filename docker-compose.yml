@@ -1,0 +1,8 @@
+services:
+  app:
+    build: .
+    container_name: xdetector-app
+    environment:
+      - TIKHUB_API_KEY=${TIKHUB_API_KEY}
+      - OPENROUTER_API_KEY=${OPENROUTER_API_KEY}
+    restart: unless-stopped
